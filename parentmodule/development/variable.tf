@@ -1,3 +1,3 @@
 variable "sks" {}
-variable "skstorages"{}
+variable "skstorages" {}
 variable "skcontainers" {}
